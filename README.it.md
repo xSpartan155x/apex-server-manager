@@ -44,19 +44,21 @@ Apex gestisce i server di The Isle Evrima. Scegli quali dinosauri si possono gio
 
 **Windows 10 / 11**
 
-1. Scarica `Apex-1.0.0-Setup.exe` dalla [pagina delle versioni](https://github.com/xSpartan155x/apex-server-manager/releases/latest).
+1. Scarica `Apex-1.0.1-Setup.exe` dalla [pagina delle versioni](https://github.com/xSpartan155x/apex-server-manager/releases/latest).
 2. Aprilo. L’installer non è firmato, quindi Windows può mostrare un avviso: controlla che l’impronta SHA-256 sia quella scritta nella versione, poi scegli **Ulteriori informazioni** e **Esegui comunque**.
 3. La guida crea il server e scarica tutto dalle fonti ufficiali.
 
 **Linux** (x86_64, systemd)
 
 ```
-tar -xzf apex-1.0.0-linux.tar.gz
-cd apex-1.0.0-linux
+tar -xzf apex-1.0.1-linux.tar.gz
+cd apex-1.0.1-linux
 sudo ./install.sh
 ```
 
 Alla fine compaiono l’indirizzo del pannello e un codice per creare il primo amministratore.
+
+**Aggiornamenti**: su Windows il programma ti dice quando esce una versione nuova e la installa quando premi, salvando prima i mondi. Su Linux ti mostra il comando da copiare. Un aggiornamento obbligatorio, per esempio per la sicurezza, serve per continuare a usarlo. Chi ha la 1.0.0 deve scaricare la 1.0.1 a mano, una volta sola.
 
 Per il server servono circa 12 GB liberi su disco e 12 GB di RAM.
 
@@ -73,11 +75,11 @@ Più server usano porte diverse, scelte in automatico: le trovi in Connessioni.
 
 ## Dati e privacy
 
-Apex non invia dati a chi lo sviluppa. Server, impostazioni e backup restano sul tuo computer, password e token sono cifrati. Disinstallare non cancella server e backup. [Privacy e note legali](https://xspartan155x.github.io/apex-server-manager/privacy.html)
+Apex non invia dati a chi lo sviluppa. Chiede solo a GitHub se c’è una versione nuova. Server, impostazioni e backup restano sul tuo computer, password e token sono cifrati. Disinstallare non cancella server e backup. [Privacy e note legali](https://xspartan155x.github.io/apex-server-manager/privacy.html)
 
 ## Sostienilo
 
-Le donazioni sono facoltative e non sbloccano nulla. [Offrimi un caffè su Ko-fi](https://ko-fi.com/xspartan155x)
+Le donazioni sono facoltative. [Offrimi un caffè su Ko-fi](https://ko-fi.com/xspartan155x)
 
 ## Licenza
 
