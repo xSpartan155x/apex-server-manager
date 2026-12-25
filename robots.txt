@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xspartan155x.github.io/apex-server-manager/sitemap.xml
